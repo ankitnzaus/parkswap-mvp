@@ -57,5 +57,13 @@ This project shows:
 - push notifications
 - admin dashboard for university analytics
 
-## Suggested GitHub repo description
-Crowdsourced student parking handover MVP built with React and TypeScript.
+## Screenshots
+
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### List a Spot
+![List Spot](./screenshots/list.png)
+
+### Claim a Spot
+![Claim Spot](./screenshots/claim.png)
