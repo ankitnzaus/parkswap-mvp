@@ -14,7 +14,7 @@ export function ProfileCard({ user }: ProfileCardProps) {
       <div className="profile-card">
         <div>
           <p className="profile-name">{user.name}</p>
-          <p className="profile-subtext">Monash student driver</p>
+          <p className="profile-subtext">Monash Student</p>
         </div>
         <div className="profile-metrics">
           <div>

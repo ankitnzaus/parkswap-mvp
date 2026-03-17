@@ -33,7 +33,7 @@ export function Header({ totalSoon, claimedCount }: HeaderProps) {
         </div>
         <div className="location-pill">
           <MapPinned size={16} />
-          Monash University Clayton · North West Parking
+          Monash University Clayton · North 1 Parking
         </div>
       </div>
     </header>
