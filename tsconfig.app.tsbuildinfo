@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/Header.tsx","./src/components/ParkingBoard.tsx","./src/components/ProfileCard.tsx","./src/components/SpotCard.tsx","./src/components/SpotForm.tsx","./src/data/mockData.ts","./src/types/index.ts"],"version":"5.9.3"}
